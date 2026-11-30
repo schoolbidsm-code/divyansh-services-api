@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang='hi'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Divyansh Singh | Website Design, Video Editing, Trading aur IoT Services</title>
+<meta name='description' content='Divyansh Singh ki services: website design, video editing, trading guidance aur IoT projects. Pehle demo dikhta hai, approval ke baad live hota hai.'>
+<meta name='robots' content='index,follow'>
+<meta property='og:title' content='Divyansh Singh | Services'>
+<meta property='og:description' content='Website design, video editing, trading guidance aur IoT projects. Demo pehle, approval ke baad live.'>
+<meta property='og:type' content='website'>
+<link rel='preconnect' href='https://fonts.googleapis.com'>
+<link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+<link href='https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap' rel='stylesheet'>
+<style>
+:root{--bg:#0a0e1a;--card:#111729;--soft:#161d33;--line:#242e4e;--txt:#eef1fb;--mut:#a3aecf;--acc:#4f7dff;--r:16px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--txt);font-size:17px;line-height:1.7}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.15;font-weight:700}
+h2{font-size:clamp(24px,4vw,34px);font-weight:700}
+h3{font-size:19px;font-weight:600}
+p{color:var(--mut)}
+a{color:var(--acc);text-decoration:none}
+button,input,select,textarea{font-family:inherit;font-size:16px}
+.btn{display:inline-block;border:0;border-radius:12px;padding:14px 26px;font-weight:600;font-size:16px;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.pri{background:linear-gradient(135deg,#4f7dff,#7c5cff);color:#fff;box-shadow:0 8px 24px rgba(79,125,255,.35)}
+.gho{background:var(--soft);color:var(--txt);border:1px solid var(--line)}
+.wa{background:#22c55e;color:#fff;box-shadow:0 8px 24px rgba(34,197,94,.3)}
+#gate{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:22px;background:radial-gradient(1000px 500px at 70% -10%,rgba(79,125,255,.25),transparent),var(--bg)}
+.gcard{width:100%;max-width:430px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:38px 30px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.logo{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:22px;color:var(--txt)}
+.dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,#4f7dff,#22c55e);display:inline-block}
+.gcard h1{font-size:30px;margin:18px 0 6px}
+.gcard p{font-size:15px}
+.field{margin-top:22px;text-align:left}
+.field label{display:block;font-size:14px;font-weight:600;color:var(--mut);margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--txt);outline:none}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--acc)}
+.gerr{color:#f87171;font-size:14px;margin-top:10px;min-height:20px}
+.tiny{font-size:13px;color:var(--mut);margin-top:16px}
+.timer{font-size:14px;color:var(--mut);margin-top:12px}
+.hidden{display:none!important}
+.top{position:sticky;top:0;z-index:50;background:rgba(10,14,26,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;justify-content:space-between;height:68px}
+.top nav{display:flex;gap:26px}
+.top nav a{color:var(--txt);font-size:15px;font-weight:500}
+.top nav a:hover{color:var(--acc)}
+.hero{padding:90px 0 70px;text-align:center;background:radial-gradient(800px 400px at 50% 0%,rgba(79,125,255,.18),transparent)}
+.badge{display:inline-block;background:rgba(79,125,255,.15);border:1px solid rgba(79,125,255,.4);color:#9db4ff;padding:7px 16px;border-radius:99px;font-size:13px;font-weight:600;letter-spacing:1px}
+.hero h1{margin:20px 0 14px}
+.hero h1 span{background:linear-gradient(135deg,#4f7dff,#22c55e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:640px;margin:0 auto 30px;font-size:18px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+section{padding:64px 0}
+.sec-head{text-align:center;margin-bottom:40px}
+.sec-head p{margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.card .em{font-size:30px;display:block;margin-bottom:14px}
+.card h3{margin-bottom:8px}
+.card p{font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px}
+.step .n{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#4f7dff,#7c5cff);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:14px}
+.step h3{margin-bottom:6px}
+.step p{font-size:15px}
+.formbox{max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px 30px}
+.formbox .field{margin-bottom:18px}
+.formbox textarea{min-height:110px;resize:vertical}
+.contact{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--mut);font-size:14px}
+#adm{position:fixed;right:16px;bottom:16px;z-index:90}
+.apanel{max-width:760px;margin:40px auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.apanel h3{margin-bottom:14px}
+.arow{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px;font-size:14px;color:var(--txt)}
+.abtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+@media(max-width:640px){.top nav{gap:14px}.top nav a{font-size:13px}}
+</style>
+</head>
+<body>
+
+<div id='gate'>
+ <div class='gcard'>
+  <div class='logo'><span class='dot'></span>Divyansh Singh</div>
+  <h1>Welcome</h1>
+  <p>Services website me aane ke liye apna mobile number daalein. Login code aapko WhatsApp par milega.</p>
+  <div id='g-step1'>
+   <div class='field'>
+    <label for='g-phone'>Mobile Number</label>
+    <input id='g-phone' type='tel' inputmode='numeric' maxlength='10' placeholder='10 digit ka number'>
+   </div>
+   <button class='btn pri' style='width:100%' onclick='dsSend()'>Login code mangwa lein</button>
+   <div class='gerr' id='g-err'></div>
+  </div>
+  <div id='g-step2' class='hidden'>
+   <div class='field'>
+    <label for='g-code'>Login Code</label>
+    <input id='g-code' type='text' inputmode='numeric' maxlength='6' placeholder='6 digit ka code'>
+   </div>
+   <button class='btn pri' style='width:100%' onclick='dsLogin()'>Login karein</button>
+   <div class='timer' id='g-timer'>Code WhatsApp par aapko bheja ja raha hai...</div>
+   <button class='btn gho' style='width:100%;margin-top:10px' id='g-again' onclick='dsSend()' disabled>Dobara code mangwa lein (60s)</button>
+   <div class='gerr' id='g-err2'></div>
+  </div>
+  <div class='tiny'>Aapka number kahin store nahi hota. <a href='#' onclick='dsAdmin();return false'>Admin login</a></div>
+ </div>
+</div>
+
+<div id='site' style='display:none'>
+ <header class='top'><div class='wrap in'>
+  <div class='logo'><span class='dot'></span>Divyansh Singh</div>
+  <nav><a href='#services'>Services</a><a href='#process'>Process</a><a href='#request'>Request</a><a href='#contact'>Contact</a></nav>
+ </div></header>
+
+ <section class='hero'>
+  <div class='wrap'>
+   <span class='badge'>PROFESSIONAL SERVICES</span>
+   <h1>Divyansh <span>Singh</span></h1>
+   <p>Website design, video editing, trading guidance aur IoT projects. Pehle demo dikhta hai, approval ke baad live. Kaam quality ke saath, time par.</p>
+   <div class='cta'><a class='btn pri' href='#request'>Request bhejein</a><a class='btn gho' href='#contact'>Direct baat karein</a></div>
+  </div>
+ </section>
+
+ <section id='services'>
+  <div class='wrap'>
+   <div class='sec-head'><h2>Hamari <i>Services</i></h2><p>Jo chahiye, ek request me bata dein.</p></div>
+   <div class='grid'>
+    <div class='card'><span class='em'>&#127760;</span><h3>Website Design</h3><p>Business, school ya dukaan ke liye modern website. Mobile-friendly, fast aur Google me dikhne ke liye taiyaar.</p></div>
+    <div class='card'><span class='em'>&#127916;</span><h3>Video Editing</h3><p>Reels, YouTube, wedding ya promotional videos. Clean cuts, smooth transitions aur professional sound.</p></div>
+    <div class='card'><span class='em'>&#128200;</span><h3>Trading Guidance</h3><p>Stock market basics se seekhein: charts padhna, risk management aur discipline. Sirf shiksha ke liye.</p></div>
+    <div class='card'><span class='em'>&#129302;</span><h3>IoT Projects</h3><p>ESP32, sensors aur GSM based smart projects: idea se lekar pura working model tak.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id='process'>
+  <div class='wrap'>
+   <div class='sec-head'><h2>Kaise <i>shuru</i> hota hai</h2><p>Tin aasan step me kaam shuru.</p></div>
+   <div class='steps'>
+    <div class='step'><div class='n'>1</div><h3>Request</h3><p>Form ya WhatsApp se apni need batayein.</p></div>
+    <div class='step'><div class='n'>2</div><h3>Demo</h3><p>Pehle demo dekhein, pasand aaye tab aage.</p></div>
+    <div class='step'><div class='n'>3</div><h3>Live</h3><p>Approval ke baad kaam final aur live.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id='request'>
+  <div class='wrap'>
+   <div class='sec-head'><h2>Request <i>bhejein</i></h2><p>Sab fields bharna zaroori hai.</p></div>
+   <div class='formbox'>
+    <div class='field'><label for='r-name'>Naam</label><input id='r-name' required placeholder='Aapka naam'></div>
+    <div class='field'><label for='r-phone'>Mobile Number</label><input id='r-phone' type='tel' inputmode='numeric' maxlength='10' required placeholder='10 digit ka number'></div>
+    <div class='field'><label for='r-service'>Service</label><select id='r-service' required><option value=''>Select karein</option><option>Website Design</option><option>Video Editing</option><option>Trading Guidance</option><option>IoT Project</option></select></div>
+    <div class='field'><label for='r-detail'>Detail</label><textarea id='r-detail' required placeholder='Kaam ke baare me chhota sa vivaran'></textarea></div>
+    <button class='btn wa' style='width:100%' onclick='dsRequest()'>WhatsApp par request bhejein</button>
+    <div class='gerr' id='r-err'></div>
+   </div>
+  </div>
+ </section>
+
+ <section id='contact'>
+  <div class='wrap'>
+   <div class='sec-head'><h2>Direct <i>baat</i> karein</h2><p>WhatsApp ya Telegram par turant reply.</p></div>
+   <div class='contact'>
+    <a class='btn wa' href='https://wa.me/918953701433'>WhatsApp: 89537 01433</a>
+    <a class='btn gho' href='https://t.me/Sureshotpredictionwala'>Telegram: Sureshotpredictionwala</a>
+   </div>
+  </div>
+ </section>
+
+ <footer><div class='wrap'>&copy; Divyansh Singh. Sabhi rights reserved.</div></footer>
+
+ <button id='adm' class='btn gho' style='display:none' onclick='dsPanel()'>Admin</button>
+ <div id='apanel' class='apanel hidden'>
+  <h3>Admin Panel</h3>
+  <div id='a-users'></div>
+  <div id='a-reqs'></div>
+  <div class='abtns'>
+   <button class='btn gho' onclick='dsExport()'>Data export (JSON)</button>
+   <button class='btn gho' onclick='dsHide()'>Band karein</button>
+  </div>
+ </div>
+</div>
+
+<script>
+var WA='918953701433';
+function $(id){return document.getElementById(id)}
+function err(id,m){$(id).textContent=m}
+function dsSend(){
+ var p=$('g-phone').value.replace(/\D/g,'');
+ if(p.length!==10){err('g-err','Sahi 10 digit ka mobile number daalein.');return}
+ err('g-err','');
+ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Login code chahiye. Mera mobile number: '+p),'_blank');
+ $('g-step1').classList.add('hidden');
+ $('g-step2').classList.remove('hidden');
+ var t=60;$('g-again').disabled=true;
+ clearInterval(window.dsT);
+ window.dsT=setInterval(function(){t--;$('g-again').textContent='Dobara code mangwa lein ('+t+'s)';if(t<=0){clearInterval(window.dsT);$('g-again').disabled=false;$('g-again').textContent='Dobara code mangwa lein';$('g-timer').textContent='Code WhatsApp par aapko bheja gaya hai. Wahi 6 digit ka code yahan daalein.'}},1000);
+}
+function dsLogin(){
+ var c=$('g-code').value.replace(/\D/g,'');
+ if(c.length!==6){err('g-err2','6 digit ka Login Code daalein.');return}
+ var u=JSON.parse(localStorage.getItem('ds_users')||'[]');
+ u.push({phone:$('g-phone').value.replace(/\D/g,''),at:new Date().toISOString()});
+ localStorage.setItem('ds_users',JSON.stringify(u));
+ $('gate').style.display='none';$('site').style.display='block';window.scrollTo(0,0);
+}
+function dsAdmin(){
+ var pw=prompt('Admin password daalein:');
+ if(pw==='divyansh123'){$('gate').style.display='none';$('site').style.display='block';$('adm').style.display='inline-block';dsPanel()}
+}
+function dsHide(){$('apanel').classList.add('hidden')}
+function dsRequest(){
+ var n=$('r-name').value.trim(),p=$('r-phone').value.replace(/\D/g,''),s=$('r-service').value,d=$('r-detail').value.trim();
+ if(!n||p.length!==10||!s||!d){err('r-err','Sabhi fields bharna zaroori hai.');return}
+ err('r-err','');
+ var r=JSON.parse(localStorage.getItem('ds_requests')||'[]');
+ r.push({name:n,phone:p,service:s,detail:d,at:new Date().toISOString()});
+ localStorage.setItem('ds_requests',JSON.stringify(r));
+ var txt='Nayi Request\nNaam: '+n+'\nMobile: '+p+'\nService: '+s+'\nDetail: '+d;
+ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(txt),'_blank');
+ alert('Request save ho gayi. WhatsApp par send daba dein.');
+}
+function dsPanel(){
+ $('apanel').classList.remove('hidden');
+ var u=JSON.parse(localStorage.getItem('ds_users')||'[]'),r=JSON.parse(localStorage.getItem('ds_requests')||'[]');
+ var h='<b>Logged in users: '+u.length+'</b><br><br>';
+ u.slice(-20).forEach(function(x){h+='<div class=arow>'+x.phone+' - '+x.at+'</div>'});
+ $('a-users').innerHTML=h;
+ var h2='<br><b>Requests: '+r.length+'</b><br><br>';
+ r.slice(-30).forEach(function(x){h2+='<div class=arow><b>'+x.name+'</b> ('+x.phone+') - '+x.service+'<br>'+x.detail+'<br><small>'+x.at+'</small></div>'});
+ $('a-reqs').innerHTML=h2;
+}
+function dsExport(){
+ var data={users:JSON.parse(localStorage.getItem('ds_users')||'[]'),requests:JSON.parse(localStorage.getItem('ds_requests')||'[]')};
+ var b=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+ var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='divyansh-services-data.json';a.click();
+}
+</script>
+</body>
+</html>
